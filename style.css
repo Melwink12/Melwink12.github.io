@@ -179,3 +179,10 @@ footer .footer-rights {
     color: #aab1c5;
     padding: 12px 0;
 }
+.buttons a {
+    text-decoration: none;
+}
+
+.buttons a:hover {
+    text-decoration: none;
+}
