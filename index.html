@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melwin - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(153, 160, 182);
+            color: white;
+            .poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 70px;
+            background-color: rgb(2, 2, 29);
+        }
+        nav ul{
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+        }
+        nav ul li a:hover{
+            color: rgb(138, 72, 110);
+            font-size: 1.2rem;
+        }
+        main hr {
+            border: 0;
+            background-color: rgb(138, 72, 110);
+            height: 1.2px;
+            margin: 60px 84px;
+        }
+        .left{
+            font-size: 1.5rem;
+        }
+        .firstSection{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 120px 0;
+        }
+        .firstSection > div{
+            width: 30%;
+        }
+        .leftSection{
+            font-size: 1.5rem;
+        }
+        .leftSection .buttons{
+            padding: 50px 0px;
+        }
+        .leftSection .btn{
+            padding: 12px;
+            background: purple;
+            color: white;
+            border: 2px solid white;
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .rightSection img{
+            width: 90%;
+        }
+        .purple{
+            color: blue;
+        }
+        .text-gray{
+            color: rgb(102, 5, 5);
+        }
+        #element{
+            color: rgb(188, 85, 192);
+        }
+        .secondSection{
+            max-width: 80vw;
+            margin: auto;
+            height: 135vh;
+        }
+        .secondSection h1{
+            font-size: 1.9rem;
+        }
+        .secondSection .box{
+            background-color: white;
+            width: 82vw;
+            height: 2px;
+            margin: 115px 10px;
+            display: flex;
+        }
+        .secondSection .vertical{
+            height: 85px;
+            width: 1.2px;
+            background-color: white;
+            margin: 0 85px;
+        }
+        .image-top{
+            width: 23px;
+            position: relative;
+            top: -32px;
+            left: -9px;
+        }
+        .vertical-title{
+            position: relative;
+            top: 75px;
+            width: 150px;
+            font-size: 16px;
+        }
+        .vertical-desc{
+            position: relative;
+            top: 86px;
+            color: gray;
+            width: 160px;
+            font-size: 11px;
+        }
+        footer{
+            background-color: purple;
+        }
+        .footer{
+            display: flex;
+            padding: 21px 120px;
+            margin: 60px 0px;
+            justify-content: space-evenly;
+        }
+        .footer ul{
+            list-style: none;
+        }
+        .footer > div{
+            width: 223px;
+        }
+        footer .footer-rights{
+            text-align: center;
+            color: gray;
+            padding: 12px 0px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Melwin Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, My Name is <span class="purple">Melwin</span>
+                <div> and I am a passionate </div>
+                    <div>Electronics and Telecommunication engineer</div>
+                    <span id="element"></span>
+                    <div class="buttons">
+                        <button class="btn">Download Resume</button>
+                        <button class="btn">LinkedIn</button>
+                    </div> 
+                </div>
+            <div class="rightSection">
+                <img src="bg4.jpg" alt="">
+            </div>
+
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img src="rf.png" alt="" class="image-top">
+            
+                <div class="vertical-title">
+                    Project engineer(April2026-Oct2026)
+                    </div>
+                <div class="vertical-desc">
+                    At Saionics Middle East FZE, I have been involved in industrial automation and electronics integration, including CAN bus communication, microcontroller-based systems and wireless serial data interfacing. I also implemented a wireless serial data bridge using Arduino MKR WiFi 1010 to connect a concrete pump remote transmitter with PC-based receiver simulation software. I also have worked with the RUT956 industrial router for wireless RS232 data communication for radio remote controllers.
+                </div>
+                </div>
+                <div class="vertical">
+                    <img src="rf.png" alt="" class="image-top">
+            
+                <div class="vertical-title">
+                    RF junior engineer(Jun2024-Nov2025)
+                    </div>
+                <div class="vertical-desc">
+                    At Exicom Technologies India Pvt Ltd, I contributed to defence communication deployments, SDR integration, and drone-based data communication for Indian Defence and private sector clients across 10+ states. Delivered reliable RF networking solutions and on-site support in extreme conditions (–30°C to +30°C, altitudes up to 19,000 ft), ensuring mission-critical connectivity in field operations.
+Conducted live demos and trials of Mesh, P2P, and P2MP communication systems, and collaborated with defence teams during Battlefield Management System (BMS) demonstrations at mission critical environment for which I have received Army letter. Skilled in RF system integration, troubleshooting, and optimization.
+                </div>
+                </div>
+                <div class="vertical">
+                    <img src="rf.png" alt="" class="image-top">
+            
+                <div class="vertical-title">
+                    3D Modeler intern(Nov2023-DEC2023)
+                    </div>
+                <div class="vertical-desc">
+                   Created 3D CAD models for mold components.
+
+Assisted in CNC machine setup and operations.
+
+Gained exposure to end-to-end mold manufacturing.
+                </div>
+                </div>
+                <div class="vertical">
+                    <img src="rf.png" alt="" class="image-top">
+            
+                <div class="vertical-title">
+                    Creative head-Student Council(Jan2023-Aug2023)
+                    </div>
+                <div class="vertical-desc">
+                    1. Conceptualised and designed event backdrops, stage decorations, and creative installations based on event themes.
+2. Created and coordinated the development of theme-based props and decorative elements for college events.
+3. Led creative planning and execution, ensuring visual consistency across event setups and decorations.
+4. Collaborated with team members to brainstorm ideas, develop concepts, and bring creative designs to life.
+5. Coordinated material selection, decoration planning, and on-site setup for various college events.
+6. Contributed to the overall visual identity and ambience of events through creative design and execution.
+                </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Melwin's Portfolio</h3>
+            </div>
+            <div class="footer-second">
+            <ul><li>Home</li>
+                <li>About</li>
+                <li>Projects</li>
+                <li>Contact Me</li>
+            </ul>
+            </div>
+            <div class="footer-third">
+                <ul><li>Home</li>
+                <li>About</li>
+                <li>Projects</li>
+                <li>Contact Me</li>
+            </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul><li>Home</li>
+                <li>About</li>
+                <li>Projects</li>
+                <li>Contact Me</li>
+            </ul>
+            </div>
+        </div>
+        <div class="footer-rights">
+            Copyright &#169; Melwinsportfolio.com | all rights reserved
+        </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+          strings: ['RF field Engineer', 'UAV,UGV and Tactical communication System integration', "Embedded Systems", 'Industrial Automation'],
+          typeSpeed: 50,
+        });
+      </script>
+</body>
+
+</html>
