@@ -186,3 +186,79 @@ footer .footer-rights {
 .buttons a:hover {
     text-decoration: none;
 }
+/* ABOUT SECTION */
+
+.aboutSection {
+    max-width: 80vw;
+    margin: 80px auto;
+    padding: 20px 0;
+}
+
+.aboutSection h1 {
+    font-size: 1.9rem;
+    margin: 8px 0 25px;
+}
+
+.about-intro {
+    max-width: 750px;
+    color: #b7bfd3;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.about-intro p {
+    margin-bottom: 12px;
+}
+
+.timeline-heading {
+    margin: 45px 0 25px;
+    font-size: 1.4rem;
+}
+
+.about-timeline {
+    position: relative;
+    max-width: 750px;
+    margin-left: 10px;
+    padding-left: 30px;
+    border-left: 2px solid #8a486e;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 35px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -38px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background: #bc55c0;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #bc55c0;
+}
+
+.timeline-content {
+    background: #111a30;
+    border: 1px solid #29334d;
+    border-radius: 10px;
+    padding: 18px 22px;
+}
+
+.timeline-date {
+    color: #bc55c0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.timeline-content h3 {
+    margin: 7px 0;
+    font-size: 17px;
+}
+
+.timeline-content p {
+    color: #b7bfd3;
+    font-size: 13px;
+    line-height: 1.7;
+}
